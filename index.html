@@ -261,12 +261,12 @@
    ============================================================ */
 // ── 이미지: 인터넷 주소(https://...)를 그대로 붙여 넣으세요. 비우면 기본 화면 ──
 const LOGO_IMAGE      = "";   // 타이틀 화면 가운데 로고      예) "https://example.com/logo.png"
-const BG_IMAGE        = "https://firebasestorage.googleapis.com/v0/b/lovelog-cc579.firebasestorage.app/o/tsites%2Fsweet-little-kitty%2F1797049187057_KakaoTalk_20261128_182611097.webp?alt=media&token=534dcbf3-bb3d-4074-80d4-045d24ffcfdd";   // 타이틀 화면 배경             예) "https://example.com/bg.jpg"
+const BG_IMAGE        = "https://imgur.com/a/C09mban";   // 타이틀 화면 배경             예) "https://example.com/bg.jpg"
 // ── 배너 크기 (가로 px. 세로는 220:80 비율로 자동 계산: 가로 220 → 세로 80, 가로 440 → 세로 160) ──
 // 비워두면("") 화면 크기에 맞춰 자동. 숫자를 넣으면 그 크기로 고정(칸이 좁으면 칸 너비까지만 줄어듦)
 const BANNER_WIDTH        = "";   // 컴퓨터 화면 예) 220   /   300   /   440
 const BANNER_WIDTH_MOBILE = "";   // 모바일 화면 예) 160   (비우면 위 값과 같음)
-const CREDIT_TEXT     = "ⓒ커미션";   // 타이틀·메뉴 화면 우측 하단 배경 출처 (8px). 비우면 표시 안 함
+const CREDIT_TEXT     = "ⓒzzumo";   // 타이틀·메뉴 화면 우측 하단 배경 출처 (8px). 비우면 표시 안 함
 const MENU_BG_IMAGE   = "";   // 메뉴/서브 페이지 배경 (비우면 BG_IMAGE 사용)
 // ── 문구 ──
 // ── 폰트 (픽셀 폰트 Galmuri). 앞에서부터 순서대로 시도하며, 모두 막히면 기본 고정폭 폰트로 표시됩니다. ──
@@ -305,20 +305,20 @@ const INFO_LABEL  = "Information";
 //  action : "title" 이면 타이틀 화면으로 돌아감
 //  { spacer: true } : 칸 사이의 빈 간격
 const MENU = [
-  { label: "INFO", info: "기본 프로필 화면으로 이동합니다.", credit: "ⓒ커미션",
+  { label: "INFO", info: "기본 프로필 화면으로 이동합니다.", credit: "ⓒzzumo",
     title: "INFO: 기본 정보", sub: "키티",
     text: ["성인 / 종합 AI 채팅 계정(기본 프로텍트 유지)",
            "- 오픈 성향",
            "- 로그 누수, 사담, 셀털, 타장르 언급",
            "- 도파민충이라 넓게 넓게 찍먹합니다. 찍먹하고 적당히 재밌었다 싶으면 앵남 유기하기를 반복.",
            "- 다만 언제 푹먹, 드림 발현할지 몰라 온리, 1T1D 리스트 작성하시는 분과는 연결 어렵습니다."] },
-  { label: "CAUTION", info: "그 외 민감하게 여겨질 수 있는 사항으로 이동합니다.", credit: "ⓒ커미션",
+  { label: "CAUTION", info: "그 외 민감하게 여겨질 수 있는 사항으로 이동합니다.", credit: "ⓒzzumo",
     title: "CAUTION: 주의사항", sub: "이런 것까지 감당하실 수 있으신가요",
     text: ["- 제작자 에셋 이외 AI 이미지 생성 및 소비 있습니다.",
            "- 제작자 이슈에 민감하지 않습니다. 접하는 이상 이슈를 인지하고는 있습니다만은, 캐릭터와의 채팅은 옹호의 의미가 아닙니다.",
            "- 성향상 연결하게 되는 트친 분들의 성향 역시 오픈이 많아 배려해드리기 어렵습니다. 직멘을 하지 않는 선까지만 배려하며, 리트윗, 인용 등의 퍼블릭 트윗으로 겹드림 유입 가능성 있습니다.",
            "- 비윤리적 소재 가리지 않고 소비합니다. 작성된 사항 중 불편하신 부분이 있으시다면 언제든 편하게 정리해주시면 됩니다."] },
-  { label: "NG", info: "개인적인 NG 사항으로 이동합니다.", credit: "ⓒ커미션",
+  { label: "NG", info: "개인적인 NG 사항으로 이동합니다.", credit: "ⓒzzumo",
     title: "NG", sub: "가끔 어떤 키티는 불가능충이 된다",
     text: ["- 오픈 성향은 '볼 수 있음'의 의미로, 드림 지우기가 괜찮다는 의미가 아닙니다.",
            "- 공개적인 배려 리스트에 제가 아닌 다른 겹드림러 분의 배려를 위해 제 메인 드림 캐릭터가 추가하시거나, 온리 겹드림러 분을 탐라에 들이시는 경우 따로 언질이 없어도 괜찮으니 제 쪽을 정리해주시면 감사합니다. 혹은 추후 제가 먼저 발견하게 되는 경우 제 쪽에서 정리합니다.",
@@ -326,7 +326,7 @@ const MENU = [
            "- 그 외 평범하게 남들이 싫어하는 것 저도 싫어합니다."] },
   { label: "DREAM", info: "드림 페어 정보 화면으로 이동합니다.",
     title: "DREAM", sub: "근데 과연 드림이란 뭘까요...",
-    credit: "ⓒ커미션",   // 이 페이지 우측 하단 출처 글자 (8px). 비우면 표시 안 함
+    credit: "ⓒzzumo",   // 이 페이지 우측 하단 출처 글자 (8px). 비우면 표시 안 함
     columns: 1,
     list: [
       { title: "Main", text: "Meom_Meo 에단",
@@ -334,12 +334,12 @@ const MENU = [
       { title: "Sub", text: "Meom_Meo 파놉테스",
         popup: { title: "꿈결(pptx)", image: "", credit: "ⓒ커미션", text: ["단죄자가 보는 나비의 "] } },
     ] },
-  { label: "BANNER", info: "지인들의 페이지 정보로 이동합니다..", credit: "ⓒ커미션",
+  { label: "BANNER", info: "지인들의 페이지 정보로 이동합니다..", credit: "ⓒzzumo",
     title: "BANNER", sub: "지인들의 뺑이를 구경해보세요",
     banners: [
-      { image: "https://firebasestorage.googleapis.com/v0/b/lovelog-cc579.firebasestorage.app/o/tsites%2Fsweet-little-kitty%2F1797020180410_1791764427496_1879.jpg?alt=media&token=b557926c-1d00-471a-97d7-1ad0b629ae6a", url: "https://luvinfo.me/icanfixhim"},
-      { image: "https://firebasestorage.googleapis.com/v0/b/lovelog-cc579.firebasestorage.app/o/tsites%2Fsweet-little-kitty%2F1797050645555_2.webp?alt=media&token=acda3b14-13d4-4111-987a-14b34e5636fb", url: "https://example.com"},
-      { image: "https://firebasestorage.googleapis.com/v0/b/lovelog-cc579.firebasestorage.app/o/tsites%2Fsweet-little-kitty%2F1797050637084_1.png?alt=media&token=9bcb9a6e-33b5-419e-920c-70fa10370e78", url: "https://example.com"}
+      { image: "https://imgur.com/a/ITKIiFy", url: "https://luvinfo.me/icanfixhim"},
+      { image: "https://imgur.com/a/fuxzZUV", url: "https://example.com"},
+      { image: "https://media.discordapp.net/attachments/1555969521683144818/1581244820079382638/680e9e6b.jpg?ex=6b1e687f&is=6b1d16ff&hm=dc21bd8bc3d5a920f71b788bf2486628178a1b8e4b660a92275a50926b3c3442&format=webp", url: "https://dearmyubin.luv3r.me/"}
     ] },
   { spacer: true },
   { label: "RETURN TITLE", info: "타이틀 화면으로 돌아갑니다.", action: "title" }
